@@ -2,6 +2,8 @@
 ![Beyond the Call Dashboard](Dash-full.png)
 Beyond the Call: An end-to-end customer support operations analytics case study using SQL and Excel to identify workload patterns, efficiency gaps, repeat-contact drivers, and AI/automation opportunities.
 
+FIND THE DASHBOARD IN THE RELASES
+
 Customer Support Operations Analytics & AI Opportunity Assessment
 
 An end-to-end operational analytics case study using PostgreSQL, Excel and a synthetic global partner-support dataset.
